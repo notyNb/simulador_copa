@@ -1,0 +1,40 @@
+{
+  "brasil": {
+    "ataque": [
+      { "nome": "Vinicius Jr", "rating": 8.9 },
+      { "nome": "Matheus Cunha", "rating": 8.3 },
+      { "nome": "Raphinha", "rating": 8.9 }
+    ],
+    "meio": [
+      { "nome": "Bruno Guimaraes", "rating": 8.6 },
+      { "nome": "Lucas Paqueta", "rating": 8.0 },
+      { "nome": "Casemiro", "rating": 8.0 }
+    ],
+    "defesa": [
+      { "nome": "Marquinhos", "rating": 8.7 },
+      { "nome": "Militao", "rating": 8.4 },
+      { "nome": "Danilo", "rating": 7.0 },
+      { "nome": "Douglas Santos", "rating": 7.5 },
+      { "nome": "Alisson", "rating": 8.9 }
+    ]
+  },
+  "franca": {
+    "ataque": [
+      { "nome": "Mbappe", "rating": 9.1 },
+      { "nome": "Cherki", "rating": 8.1 },
+      { "nome": "Dembele", "rating": 9.0 },
+      { "nome": "Olise", "rating": 8.6 }
+    ],
+    "meio": [
+      { "nome": "Tchouameni", "rating": 8.2 },
+      { "nome": "Camavinga", "rating": 8.1 }
+    ],
+    "defesa": [
+      { "nome": "Upamecano", "rating": 8.0 },
+      { "nome": "Kounde", "rating": 8.1 },
+      { "nome": "Theo Hernandez", "rating": 8.3 },
+      { "nome": "Konaté", "rating": 8.6},
+      { "nome": "Maignan", "rating": 8.7 }
+    ]
+  }
+}
