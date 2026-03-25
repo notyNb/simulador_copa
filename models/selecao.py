@@ -27,3 +27,10 @@ class Selecao:
         forca = (ataque * 0.4) + (meio * 0.35) + (defesa * 0.25)
 
         return forca
+    
+    def comparar_setores(self, outra):
+        return {
+            "ataque": (self.media_ataque(), outra.media_ataque()),
+            "meio": (self.media_meio(), outra.media_meio()),
+            "defesa": (self.media_defesa(), outra.media_defesa())
+        }
